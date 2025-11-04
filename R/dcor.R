@@ -1,0 +1,3 @@
+dcor <- function(x, y, bc = FALSE) {
+  unlist( Rfast::dcor(x, y, bc = bc) )
+}
