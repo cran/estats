@@ -24,7 +24,7 @@ dcov.test <- function(x, y, R = 1) {
       stat <- Rfast::dcov(x, y, bc = TRUE)
       pstat <- numeric(R)
       for ( i in 1:R ) {
-        id <- Rfast2::Sample.int(n, n)
+        id <- rangen::Sample.int(n, n)
         pstat[i] <- Rfast::dcov(x, y[id, ], bc = TRUE)
       }
     }

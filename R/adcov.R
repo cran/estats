@@ -6,8 +6,8 @@ adcov <- function(x, y, bc = FALSE, K = 100) {
   type <- "V"
   if ( bc )  type = "U"
   for ( i in 1:K ) {
-    zx <- Rfast::Rnorm(px)  ;  zx <- zx / sqrt( sum(zx^2) )
-    zy <- Rfast::Rnorm(py)  ;  zy <- zy / sqrt( sum(zy^2) )
+    zx <- rangen::Rnorm(px)  ;  zx <- zx / sqrt( sum(zx^2) )
+    zy <- rangen::Rnorm(py)  ;  zy <- zy / sqrt( sum(zy^2) )
     xp <- as.vector( x %*% zx )  ;  yp <- as.vector( y %*% zy )
     dv[i] <- dcov::dcov2d(xp, yp, type = type)
   }

@@ -1,12 +1,12 @@
-fc74d4b6a8c84c54cddd3d210e0e8ea2 *DESCRIPTION
-32767e2333a48adb78467ae272f75d9c *NAMESPACE
-c66fe4292629c551e5d44436bbb4fa07 *R/adcov.R
-e4289c613d004c7c9821202c91cd5d5e *R/adcov.test.R
+98c15162dc41a49778c20d70fe6fc589 *DESCRIPTION
+33fe099d7bb0a58e949dc7abe4387659 *NAMESPACE
+8af961aa04ebc2557eae95b64b20e8c4 *R/adcov.R
+88d71acc87982cc71e445ee10759162a *R/adcov.test.R
 018fecd0ab9c0a940359b85c1a4264b1 *R/dcor.R
 1de030f00578652e13a804284d572e76 *R/dcor.ttest.R
 98d8a3cc129dd5784c08920c4e3ad226 *R/dcorm.R
 66b394c2488372ce2fe0d9b09c4d0f19 *R/dcov.R
-3bc692cdbde758b05c1deda4b08d9815 *R/dcov.test.R
+b2a35217652f6b97d645e26d948fe964 *R/dcov.test.R
 f15d090e80488cf7cab81f94c9401baf *R/dvar.R
 9b8819e13fbd879d4539b0ca2e5b7fe7 *R/edist.R
 6ba6f9ab9c5689a929ae018cccb1e1ec *R/eqdist.etest.R
@@ -25,6 +25,6 @@ f87be61ab96fd9aa9a02327c7140da22 *man/eqdist.etest.Rd
 f543e1793ed452eae9662c40c35269c6 *man/mpdcor.Rd
 e0f9c30a03a0540d02faf029b6f14f09 *man/mpdcor.test.Rd
 20f8d5e11b7732ce5a7a0220ee86e867 *man/normal.etest.Rd
-7e300b028cd8c98bb3653f53857da466 *man/pdcor-package.Rd
+2d56aa16c86df30166d0b0b743db30ed *man/pdcor-package.Rd
 12e94ba6cf008b684e6af2d709cefd58 *man/pdcor.Rd
 bb82dde0fec0a4635b439c9ba367d7c7 *man/pdcor.test.Rd
